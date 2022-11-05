@@ -216,6 +216,7 @@ void blurring(char outputImageName[], int sizeM){
 
 Imagen original
 
+https://drive.google.com/drive/folders/1YMa3fu8HwqmVsMYIPeOFW4WhODq40wiJ?usp=share_link
 
 GIF
 
@@ -224,6 +225,7 @@ GIF
 Imagen original
 
 
+https://drive.google.com/drive/folders/1YMa3fu8HwqmVsMYIPeOFW4WhODq40wiJ?usp=share_link
 
 GIF
 
