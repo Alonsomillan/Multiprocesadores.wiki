@@ -1,6 +1,5 @@
 ### Objetivo:
-El objetivo de esta activad es que usando dos diferentes imágenes (<700 pixeles
-por lado y >2000 pixeles por lado) realizar el efecto de desenfoque y rotación de la
+El objetivo de esta activad es que usando dos diferentes imágenes (<700 pixeles por lado y >2000 pixeles por lado) realizar el efecto de desenfoque y rotación de la
 imagen, estas tareas se deben de ejecutar de manera paralela y compara el
 tiempo de ejecución con respecto a la misma tarea realizada pero sin el uso de
 threads. Como resultado de su proceso, se deben generar 2 archivos .gif (usando
