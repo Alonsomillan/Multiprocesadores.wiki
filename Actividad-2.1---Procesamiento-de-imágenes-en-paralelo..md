@@ -8,7 +8,7 @@ horizontal y b) vertical de una imagen .bmp normal (700x700) y una gran formato
 ### Desarrollo:
 Para el desarrollo de esta actividad lo primero que se hizo fue conseguir dos
 imágenes que cumplieran con los requisitos de tamaño, siendo la primera de
-700*700 y la segunda de 3840*2160, ya teniendo estas imágenes nos
+700*700 y la segunda de 3840 * 2160, ya teniendo estas imágenes nos
 encontramos en que están en formato .jpg, por lo que se procedió a convertilas en
 formato .bmp con ayuda de una herramienta Online.
 Ya con las imágenes en este formato lo siguiente fue ponerlos como entrada en el
