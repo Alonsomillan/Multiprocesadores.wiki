@@ -31,25 +31,31 @@ diferencia del tiempo.
 
 Velocidad de lecto escritura de la memoria cache
 
+
 ![image](https://user-images.githubusercontent.com/75091603/200093674-beb27e65-1986-4124-b119-abc4aa92921d.png)
 
 Velocidad de lecto escritura del disco duro
+
 
 ![image](https://user-images.githubusercontent.com/75091603/200093688-49369424-f3e8-4642-bf0a-63fbce4d0d62.png)
 
 Velocidad de lecto escritura de la memoria RAM
 
+
 ![image](https://user-images.githubusercontent.com/75091603/200093701-1005faf7-2841-4360-94c9-5cd9a7543ff5.png)
 
 Velocidad de lecto escritura de la memoria cache con coseno
+
 
 ![image](https://user-images.githubusercontent.com/75091603/200093751-1d19c18f-408d-4f8e-a8a9-0d586e119938.png)
 
 Velocidad de lecto escritura de la memoria cache con potencia
 
+
 ![image](https://user-images.githubusercontent.com/75091603/200093759-47312f7d-ea6b-4d41-9be7-80845201babd.png)
 
 Velocidad de lecto escritura de la memoria cache con exponencial
+
 
 ### Conclusión:
 En conclusión podemos ver que la lecto escritura usando la memoria RAM toma
