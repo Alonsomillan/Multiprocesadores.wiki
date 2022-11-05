@@ -65,6 +65,7 @@ manera que se pudieran ver diferencias y se paró de realizar pruebas cuando el 
 dejo de variar.
 
 ![image](https://user-images.githubusercontent.com/75091603/200093532-089dcd5b-db9f-4e89-88fb-25be24f04a25.png)
+
 Como podemos observar entre 1 y 10 threads el tiempo de ejecución fue aumentando,
 después, de 11 a 40 el tiempo fue reduciendo, finalmente de 41 en adelante el tiempo de
 ejecución se mantuvo constante.
