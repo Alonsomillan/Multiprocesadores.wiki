@@ -22,9 +22,7 @@ El tercer código realiza igualmente la ecuación de Euler pero esta vez con arr
 para que esta vez se almacene en la RAM, dándonos como salida el valor y
 tiempo de ejecución.
 Para la tercera parte de esta actividad se cambio la operación principal del primer
-código y se multiplico el numero de pasos empleado por 10 para tener una mayor
-diferencia del tiempo.
-
+ultimo codigo.
 ### Codigo
 
 Codigo para obtener el tiempo de lecto/escrituta de la memoria cache
@@ -263,7 +261,7 @@ void iteracion(int N, FILE *x)
           h=(b-a)/N;
           t=a+(h*i);
           ab=t*t;
-          w=w+h*(1+pow(t-w,2));
+          w=w+h*(1+pow(t-w,2)); // aqui se puede cambiar el pow por cualquier otra función
           fprintf(x, "%f\t %f \t numero de thread:%d\n", t+h, w,omp_get_thread_num());
          } }
 ```
@@ -287,17 +285,17 @@ Velocidad de lecto escritura de la memoria RAM
 
 ![image](https://user-images.githubusercontent.com/75091603/200093701-1005faf7-2841-4360-94c9-5cd9a7543ff5.png)
 
-Velocidad de lecto escritura de la memoria cache con coseno
+Velocidad de lecto escritura con coseno
 
 
 ![image](https://user-images.githubusercontent.com/75091603/200093751-1d19c18f-408d-4f8e-a8a9-0d586e119938.png)
 
-Velocidad de lecto escritura de la memoria cache con potencia
+Velocidad de lecto escritura con potencia
 
 
 ![image](https://user-images.githubusercontent.com/75091603/200093759-47312f7d-ea6b-4d41-9be7-80845201babd.png)
 
-Velocidad de lecto escritura de la memoria cache con exponencial
+Velocidad de lecto escritura con exponencial
 
 
 ### Conclusión:
