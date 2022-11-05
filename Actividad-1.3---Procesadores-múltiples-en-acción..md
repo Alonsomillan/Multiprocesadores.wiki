@@ -9,6 +9,24 @@ cada uno de estos casos se ejecuto 15 veces el código para poder realizar una
 grafica en la que se mostrara la forma en que cada uno de los threads solicitados
 atiende al llamado.
 
+### Codigo
+```c
+#include <stdio.h>
+#include <omp.h>
+#define NUM_THREADS 3 //Se prueba con 3, 6, 9, 12, 15 y 18 threads.
+
+int main()
+{
+        omp_set_num_threads(NUM_THREADS);
+#pragma omp parallel
+    {
+        int ID = omp_get_thread_num();
+        printf("\nProcesadores(%d) ", ID);
+        printf("Multiples(%d) ", ID);
+        printf("en accion(%d) ", ID);
+    }
+}
+```
 ### Resultados:
 En las siguientes graficas se muestran el número de veces en las que se repitió
 como primer thread disponible uno de estos en los diferentes casos.
