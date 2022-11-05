@@ -26,10 +26,222 @@ código y se multiplico el numero de pasos empleado por 10 para tener una mayor
 diferencia del tiempo.
 
 ### Codigo
+
+Codigo para obtener el tiempo de lecto/escrituta de la memoria cache
 ```c
+#include <stdio.h>
+#include <omp.h>
+
+static long num_pasos =  1000000000; // Definimos el número de pasos
+double paso;
+
+#define NUM_THREADS 200 // Definimos el número de threads
+
+void main(){
+	int i, nthreads;
+	double pi, sum[NUM_THREADS], t1, t2, tiempo; // Definimos constantes
+	paso = 1.0/num_pasos; // Definimos el paso que se va a evaluar
+	omp_set_num_threads(NUM_THREADS);
+	const double startTime = omp_get_wtime();
+	t1 = omp_get_wtime();
+	#pragma omp parallel
+	{
+	int i, id, nthrds; 
+	double x;
+		id = omp_get_thread_num(); // Se captura la etiqueta del hilo que entra
+		nthrds = omp_get_num_threads();
+		if (id==0) nthreads = nthrds;
+		for (i = id, sum[id]=0.0; i<num_pasos; i=i+nthrds){
+				x =  (i+0.5)*paso; // Definimos el punto que se evalua
+				sum [id]+=4.0/(1.0+x*x);
+		}
+	}
+
+	for (i=0, pi=0.0; i<nthreads; i++){
+			pi+=sum[i]*paso;
+	}
+
+	t2=omp_get_wtime();
+	const double endTime = omp_get_wtime();
+	tiempo = t2-t1; // Calculamos e imprimimos los resultados y tiempo
+	printf("pi=(%lf)\n",pi);
+	printf("tomo (%lf) segundos\n",(endTime-startTime));
+}
+```
+Codigo para obtener el tiempo de lecto/escrituta de la memoria RAM
+```c
+//lecto escritura en RAM
+#include <stdio.h>
+#include <omp.h>
+#include <math.h>
+#define NUM_THREADS 6
+int N = 10000000;
+
+double h,t[0],w[0],ab;
+FILE *fptr;
+void iteracion(int N,FILE *x);
+
+double w0=0.5,a=0,b=2;
+int i;
+int main()
+{ omp_set_num_threads(NUM_THREADS);
+const double startTime = omp_get_wtime();      
+fptr=fopen("EulerRAM.txt","w");
+printf("Numero de pasos:%d \n", N);
+fprintf(fptr, "Datos que encuentra el metodo de Euler(variable ind.\t variable dep.\t numero de thread)\n");
+    //empezamos pragma aqui
+    //fprintf(fptr, "%f\t %f\n", a, w);
+    #pragma omp parallel
+{
+        #pragma omp sections
+    {
+        #pragma omp section 
+            (void)iteracion(10000000,fptr);
+    }
+}       
+//terminamos prgrama aqui
+
+    for(i=0;i<N;i++){
+        fprintf(fptr, "%f\t %f\n", t[i], w[i]);
+    }
+    const double endTime = omp_get_wtime();
+    printf("tomo (%lf) segundos\n",(endTime-startTime));
+    fclose(fptr);
+    return (0);
+}
+
+void iteracion(int N, FILE *x)
+{   
+    //double h,t[N],w[N],ab;
+    h=(b-a)/N;
+    w[0] = w0;
+    t[0] = a;
+    for(i=0;i<N;i++){
+        t[i]=a+(h*i);
+        w[i]=w[i-1]+h*(1+t[i-1]*t[i-1]-w[i-1]); //para elinciso 3 agregamos funcoines aqui
+    }
+}    
+
+```
+
+Codigo para obtener el tiempo de lecto/escrituta de memoria del HD
+```c
+//lecto escritura en el disco duro
+#include <stdio.h>
+#include <omp.h>
+#include <math.h>
+#define NUM_THREADS 6
+//esto es task
+FILE *fptr;
+
+void iteracion(int N,FILE *x);
+
+int main()
+{  omp_set_num_threads(NUM_THREADS);
+
+   fptr=fopen("EulerHD.txt","w");
+
+const double startTime = omp_get_wtime();
+
+   #pragma omp parallel
+{
+     #pragma omp sections
+    {
+       #pragma omp section
+         (void)iteracion(500000,fptr);
+   }
+}
+
+const double endTime = omp_get_wtime();
+	printf("tomo (%lf) segundos\n",(endTime-startTime));
+
+   fclose(fptr);
+   return (0);}
+void iteracion(int N, FILE *x)
+{
+	printf("Numero de pasos:%d Atendido por thread:%d\n", N,omp_get_thread_num());
+	fprintf(x, "Datos que encuentra el metodo de Euler(variable ind.\t variable dep.\t numero de thread)\n");
+      double h,t,w,ab;
+      double w0=0.5,a=0,b=2;
+      int i;
+      w=w0;
+      fprintf(x, "%f\t %f\n", a, w);
+      for(i=0;i<N;i++){
+          h=(b-a)/N;
+          t=a+(h*i);
+          ab=t*t;
+          w=w+h*1+(t-w,2);//inciso 3 aqui
+          fprintf(x, "%f\t %f \t numero de thread:%d\n", t+h, w,omp_get_thread_num());
+         } }
+```
 
 
+Codigo para obtener el tiempo de lecto/escrituta de memoria del 
+```c
+#include <stdio.h>
+#include <omp.h>
+#include <math.h>
+#define NUM_THREADS 6
 
+   FILE *fptr;
+   FILE *fptr1;
+   FILE *fptr2;
+   FILE *fptr3;
+   FILE *fptr4;
+   FILE *fptr5;
+void iteracion(int N,FILE *x);
+
+int main()
+{  omp_set_num_threads(NUM_THREADS);
+
+   fptr=fopen("Euler_n_0.txt","w");
+   fptr1=fopen("Euler_n_1.txt","w");
+   fptr2=fopen("Euler_n_2.txt","w");
+   fptr3=fopen("Euler_n_3.txt","w");
+   fptr4=fopen("Euler_n_4.txt","w");
+   fptr5=fopen("Euler_n_5.txt","w");
+
+   #pragma omp parallel
+{
+     #pragma omp sections
+    {
+       #pragma omp section
+         (void)iteracion(80,fptr);//20//2000900
+       #pragma omp section
+         (void)iteracion(85,fptr1);//200//2000400
+       #pragma omp section
+         (void)iteracion(82,fptr2);//2000//2000700
+       #pragma omp section
+         (void)iteracion(83,fptr3);//20000//2000800
+       #pragma omp section
+         (void)iteracion(84,fptr4);//200000//2000500
+       #pragma omp section
+         (void)iteracion(86,fptr5);//2000000//2000100
+   }
+}
+   fclose(fptr);
+   fclose(fptr1);
+   fclose(fptr2);
+   fclose(fptr3);
+   fclose(fptr4);
+   fclose(fptr5);
+   return (0);}
+void iteracion(int N, FILE *x)
+{
+	printf("Numero de pasos:%d Atendido por thread:%d\n", N,omp_get_thread_num());
+	fprintf(x, "Datos que encuentra el metodo de Euler(variable ind.\t variable dep.\t numero de thread)\n");
+      double h,t,w,ab;
+      double w0=0.5,a=0,b=2;
+      int i;
+      w=w0;
+      fprintf(x, "%f\t %f\n", a, w);
+      for(i=0;i<N;i++){
+          h=(b-a)/N;
+          t=a+(h*i);
+          ab=t*t;
+          w=w+h*(1+pow(t-w,2));
+          fprintf(x, "%f\t %f \t numero de thread:%d\n", t+h, w,omp_get_thread_num());
+         } }
 ```
 
 ### Resultados:
