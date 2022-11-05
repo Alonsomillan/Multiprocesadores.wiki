@@ -25,6 +25,13 @@ Para la tercera parte de esta actividad se cambio la operación principal del pr
 código y se multiplico el numero de pasos empleado por 10 para tener una mayor
 diferencia del tiempo.
 
+### Codigo
+```c
+
+
+
+```
+
 ### Resultados:
 
 ![image](https://user-images.githubusercontent.com/75091603/200093641-0685471e-129a-4b96-83f4-01b02d65e29d.png)
