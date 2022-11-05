@@ -22,34 +22,52 @@ ordenes tales como frotarla en su horizontal, su vertical o ambas.
 ### Resultados:
 
 ![image](https://user-images.githubusercontent.com/75091603/200094451-11cdf64a-5faf-4d6c-bc72-faa73145b03a.png)
+
 Imagen original
 
+
 ![image](https://user-images.githubusercontent.com/75091603/200094502-e32b0388-3e31-4fda-9c3d-2ba45439c237.png)
+
 Imagen 700*700 en blanco y negro
 
+
 ![image](https://user-images.githubusercontent.com/75091603/200094508-73252821-0b1d-4b9d-a732-5969aa195769.png)
+
 Imagen 700*700 en blanco y negro invertida respecto a la horizontal
 
+
 ![image](https://user-images.githubusercontent.com/75091603/200094519-dcdfd048-8d87-415d-99af-bd1da5beb5c3.png)
+
 Imagen 700*700 en blanco y negro invertida respecto a la vertical
 
+
 ![image](https://user-images.githubusercontent.com/75091603/200094527-707de9d0-9db2-4bb5-a060-7af8888f26c7.png)
+
 Imagen 700*700 en blanco y negro invertida respecto a la vertical y horizontal
+
 
 Imagen original
 
 
 ![image](https://user-images.githubusercontent.com/75091603/200094581-52bcfdd3-09a1-4977-b994-8c477e28ac8c.png)
+
 Imagen 3840*2160 en blanco y negro
 
+
 ![image](https://user-images.githubusercontent.com/75091603/200094591-793520f3-ec35-484e-828d-fc4bc4d0b204.png)
+
 Imagen 3840*2160 en blanco y negro invertida respecto a la horizontal
 
+
 ![image](https://user-images.githubusercontent.com/75091603/200094600-afcb30ca-e06d-4be9-b70c-269148e4986b.png)
+
 Imagen 3840*2160 en blanco y negro invertida respecto a la vertical
 
+
 ![image](https://user-images.githubusercontent.com/75091603/200094606-7b1b6554-75bd-41f2-8e7b-16f402505181.png)
+
 Imagen 3840*2160 en blanco y negro invertida respecto a la horizontal y vertical
+
 
 ### Conclusión:
 En conclusión podemos decir que garcías a los threads podemos procesar
