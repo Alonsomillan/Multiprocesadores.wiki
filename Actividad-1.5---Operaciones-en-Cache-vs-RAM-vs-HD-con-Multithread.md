@@ -132,14 +132,23 @@ Codigo para obtener el tiempo de lecto/escrituta de memoria del HD
 #include <math.h>
 #define NUM_THREADS 6
 //esto es task
-FILE *fptr;
-
+   FILE *fptr;
+   FILE *fptr1;
+   FILE *fptr2;
+   FILE *fptr3;
+   FILE *fptr4;
+   FILE *fptr5;
 void iteracion(int N,FILE *x);
 
 int main()
 {  omp_set_num_threads(NUM_THREADS);
 
-   fptr=fopen("EulerHD.txt","w");
+   fptr=fopen("Euler_n_0.txt","w");
+   fptr1=fopen("Euler_n_1.txt","w");
+   fptr2=fopen("Euler_n_2.txt","w");
+   fptr3=fopen("Euler_n_3.txt","w");
+   fptr4=fopen("Euler_n_4.txt","w");
+   fptr5=fopen("Euler_n_5.txt","w");
 
 const double startTime = omp_get_wtime();
 
@@ -148,7 +157,17 @@ const double startTime = omp_get_wtime();
      #pragma omp sections
     {
        #pragma omp section
-         (void)iteracion(500000,fptr);
+         (void)iteracion(20,fptr);//20//2000900//80
+       #pragma omp section
+         (void)iteracion(200,fptr1);//200//2000400//85
+       #pragma omp section
+         (void)iteracion(2000,fptr2);//2000//2000700//82
+       #pragma omp section
+         (void)iteracion(20000,fptr3);//20000//2000800//83
+       #pragma omp section
+         (void)iteracion(200000,fptr4);//200000//2000500//84
+       #pragma omp section
+         (void)iteracion(2000000,fptr5);//2000000//2000100//86
    }
 }
 
@@ -156,6 +175,11 @@ const double endTime = omp_get_wtime();
 	printf("tomo (%lf) segundos\n",(endTime-startTime));
 
    fclose(fptr);
+   fclose(fptr1);
+   fclose(fptr2);
+   fclose(fptr3);
+   fclose(fptr4);
+   fclose(fptr5);
    return (0);}
 void iteracion(int N, FILE *x)
 {
@@ -170,7 +194,7 @@ void iteracion(int N, FILE *x)
           h=(b-a)/N;
           t=a+(h*i);
           ab=t*t;
-          w=w+h*1+(t-w,2);//inciso 3 aqui
+          w=w+h*(1+(t-w,2));
           fprintf(x, "%f\t %f \t numero de thread:%d\n", t+h, w,omp_get_thread_num());
          } }
 ```
