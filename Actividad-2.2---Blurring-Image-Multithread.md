@@ -219,8 +219,13 @@ Imagen original
 
 GIF
 
+![image](https://user-images.githubusercontent.com/75091603/200094761-edc3cb0e-d093-4129-80f5-8c5a6ba76969.png)
+
+Imagen original
 
 
+
+GIF
 
 
 
