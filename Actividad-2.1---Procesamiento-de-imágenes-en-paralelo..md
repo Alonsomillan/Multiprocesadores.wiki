@@ -19,6 +19,140 @@ algoritmo en el que se iba guardando una copia de la posición original de los
 pixeles para crear una copia de estos en el que se encontraran en diferentes
 ordenes tales como frotarla en su horizontal, su vertical o ambas.
 
+### Codigo
+```c
+#include <stdio.h>
+#include <stdlib.h>
+#include <omp.h>
+
+#define NUM_THREADS 20
+
+void mirror();
+void invert();
+
+int main()
+{
+    invert();
+    return 0;
+}
+
+void mirror(){
+
+    omp_set_num_threads(NUM_THREADS);
+    FILE *image, *outputImage, *lecturas;
+    image = fopen("ra1.bmp","rb");         
+    outputImage = fopen("ram1.bmp","wb");  \
+ 
+    long ancho;
+    long alto;
+
+    unsigned char r, g, b;               //Pixel
+
+    unsigned char xx[54]; 
+
+      for(int i=0; i<54; i++){
+        xx[i] = fgetc(image);
+        fputc(xx[i], outputImage);
+      }
+      
+
+    ancho = (long)xx[20]*65536+(long)xx[19]*256+(long)xx[18];
+    alto  = (long)xx[24]*65536+(long)xx[23]*256+(long)xx[22];
+    long n = ancho*alto;
+
+    unsigned char* arr_in = (unsigned char*)malloc(n*3*sizeof(unsigned char));
+
+   
+      for(int i=0; i<n; i++){
+
+       b = fgetc(image);
+       g = fgetc(image);
+       r = fgetc(image);
+
+       unsigned char pixel = 0.21*r+0.72*g+0.07*b;
+
+       arr_in[i]=pixel;
+
+    }
+
+    #pragma omp parallel
+    {
+    int k;
+
+    #pragma omp for schedule(dynamic)
+    for (int i=1;i<=(alto);i++){
+        for (int j=0;j<(ancho);j++){        
+        k = (ancho * i) - j;
+        putc(arr_in[k],outputImage);
+        putc(arr_in[k],outputImage);
+        putc(arr_in[k],outputImage);              
+    }
+    }
+    }
+
+    fclose(image);
+    fclose(outputImage);
+}
+
+void invert(){
+
+    omp_set_num_threads(NUM_THREADS);
+    FILE *image, *outputImage, *lecturas;
+    image = fopen("ra1.bmp","rb");         
+    outputImage = fopen("rai1.bmp","wb");  \
+ 
+    long ancho;
+    long alto;
+
+    unsigned char r, g, b;               //Pixel
+
+    unsigned char xx[54]; 
+
+      for(int i=0; i<54; i++){
+        xx[i] = fgetc(image);
+        fputc(xx[i], outputImage);
+      }
+      
+
+    ancho = (long)xx[20]*65536+(long)xx[19]*256+(long)xx[18];
+    alto  = (long)xx[24]*65536+(long)xx[23]*256+(long)xx[22];
+    long n = ancho*alto;
+
+    unsigned char* arr_in = (unsigned char*)malloc(n*3*sizeof(unsigned char));
+
+   
+      for(int i=0; i<n; i++){
+
+       b = fgetc(image);
+       g = fgetc(image);
+       r = fgetc(image);
+
+       unsigned char pixel = 0.21*r+0.72*g+0.07*b;
+
+       arr_in[n-i]=pixel;
+
+    }
+
+    #pragma omp parallel
+    {
+    int k;
+
+    #pragma omp for schedule(dynamic)
+    for (int i=1;i<=(alto);i++){
+        for (int j=0;j<(ancho);j++){        
+        k = (ancho * i) - j;
+        putc(arr_in[k],outputImage);
+        putc(arr_in[k],outputImage);
+        putc(arr_in[k],outputImage);              
+    }
+    }
+    }
+
+    fclose(image);
+    fclose(outputImage);
+}
+```
+
 ### Resultados:
 
 ![image](https://user-images.githubusercontent.com/75091603/200094451-11cdf64a-5faf-4d6c-bc72-faa73145b03a.png)
