@@ -11,6 +11,31 @@ Como parte de este proyecto crearemos una cuenta en Google Cloud y con esto una 
 
 Entramos a la página https://cloud.google.com y damos click en "Comenzar sin costo"
 
+-1
+
+Procedemos al llenado de datos y damos click en "Continuar"
+
+-2
+
+Seguimos llenando datos solicitados
+
+-3
+
+Damos click en "INICIAR PRUEBA GRATUITA"
+
+-4
+
+Llenamos una pequeña encuesta y damos click en "LISTO"
+
+-5
+
+Después de este proceso seremos llevados a esta página
+
+-6
+
+## Crear instancia de virtual machine
+
+
 
 
 
