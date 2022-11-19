@@ -59,11 +59,33 @@ Para finalizar damos click en "CREAR"
 
 -13
 
+## Tutorial virtual machine
 
+Dentro de la recién creada virtual machine, podremos abrir la terminal dando click en en el triangulo de SSH y "Abrir en otra ventana del navegador"
 
- 
+-14
 
+Procederemos a ejecutar los siguientes comandos:
+`sudo apt-get update` para actualizar
 
+-15
+
+`sudo apt-get install nano` como editor de programas dentro de la vm
+`sudo apt-get install gcc` para ejecutar programas en c
+
+-16 
+
+Después de las instalaciones subimos nuestro primer archivo dando click en "SUBIR ARCHIVO"
+
+-17 y 18
+
+Para compilar el archivo usamos `gcc -fopenmp 1_3.c` en este caso "1_3.c es el nombre de nuestro archivo y para ejecutarlo `/.a.out`
+
+-19
+
+Para modificar el archivo usamos `nano 1_3.c` , ya realizados los cambios necesarios tecleamos `Ctrl + X` y luego `Y` para confirmar los cambios y después `Enter` para guardar 
+
+-20
 
 
 # Resultados
