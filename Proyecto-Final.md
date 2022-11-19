@@ -33,8 +33,35 @@ Después de este proceso seremos llevados a esta página
 
 -6
 
-## Crear instancia de virtual machine
+## 2. Crear instancia de virtual machine
 
+Procederemos a crear una nueva instancia de virtual machine dando click en la barra lateral izquierda, después en "Compute Engine" y de ahí a "Instancias de VM"
+
+-7
+
+Damos click en "Habilitar"
+
+-8
+
+Damos click en cualquiera de los dos botones de "CREAR INSTANCIA"
+
+-9
+
+Le asignamos un nombre a la virtual machine y configuramos
+
+-10
+
+Damos click en "CAMBIAR" donde configuraremos Ubuntu como sistema operativo
+
+-11 y 12
+
+Para finalizar damos click en "CREAR"
+
+-13
+
+
+
+ 
 
 
 
