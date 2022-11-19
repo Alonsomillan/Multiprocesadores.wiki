@@ -12,80 +12,105 @@ Como parte de este proyecto crearemos una cuenta en Google Cloud y con esto una 
 Entramos a la página https://cloud.google.com y damos click en "Comenzar sin costo"
 
 -1
+![1](https://user-images.githubusercontent.com/75091603/202873312-3173058d-c510-4e65-9189-0e7099100618.png)
+
 
 Procedemos al llenado de datos y damos click en "Continuar"
 
 -2
+![2](https://user-images.githubusercontent.com/75091603/202873317-d261b4dd-099f-422b-a316-1c294452ea15.png)
 
 Seguimos llenando datos solicitados
 
 -3
+![3](https://user-images.githubusercontent.com/75091603/202873319-d9745798-20d2-4789-9981-4fd7352d6005.png)
+
 
 Damos click en "INICIAR PRUEBA GRATUITA"
 
 -4
+![4](https://user-images.githubusercontent.com/75091603/202873324-5ff7b6c1-70c2-4c0f-8aba-454206e974c0.png)
+
 
 Llenamos una pequeña encuesta y damos click en "LISTO"
 
 -5
+![5](https://user-images.githubusercontent.com/75091603/202873326-ebf57ed3-3f1e-464a-b1e3-7ad692176acf.png)
 
 Después de este proceso seremos llevados a esta página
 
 -6
+![6](https://user-images.githubusercontent.com/75091603/202873328-7875ca99-21ee-495e-9e1c-1230c22565c2.png)
 
 ## 2. Crear instancia de virtual machine
 
 Procederemos a crear una nueva instancia de virtual machine dando click en la barra lateral izquierda, después en "Compute Engine" y de ahí a "Instancias de VM"
 
 -7
+![7](https://user-images.githubusercontent.com/75091603/202873331-4b8cce6f-3909-4058-91c3-9b059fef462d.png)
 
 Damos click en "Habilitar"
 
 -8
+![8](https://user-images.githubusercontent.com/75091603/202873336-0f77eec6-7505-4de0-aa4a-3b5fcb6af62d.png)
 
 Damos click en cualquiera de los dos botones de "CREAR INSTANCIA"
 
 -9
+![9](https://user-images.githubusercontent.com/75091603/202873337-859f4348-0735-4dce-9329-b6f3030c9697.png)
 
 Le asignamos un nombre a la virtual machine y configuramos
 
 -10
+![10](https://user-images.githubusercontent.com/75091603/202873339-1ab215b9-cf79-4dda-a56a-f2c45a520d65.png)
+
 
 Damos click en "CAMBIAR" donde configuraremos Ubuntu como sistema operativo
 
 -11 y 12
+![11](https://user-images.githubusercontent.com/75091603/202873344-cda33e2f-c5c0-4a90-99b8-a30ff7f5f333.png)
+![12](https://user-images.githubusercontent.com/75091603/202873346-24e41243-0fef-4483-a79b-ce69fa1bcd2b.png)
 
 Para finalizar damos click en "CREAR"
 
 -13
+![13](https://user-images.githubusercontent.com/75091603/202873360-43c1dd65-8f0c-4b9b-a32b-5f6442c976ca.png)
 
 ## Tutorial virtual machine
 
 Dentro de la recién creada virtual machine, podremos abrir la terminal dando click en en el triangulo de SSH y "Abrir en otra ventana del navegador"
 
 -14
+![14](https://user-images.githubusercontent.com/75091603/202873362-120b8cf8-51a3-4360-afef-5c9a913979a7.png)
 
 Procederemos a ejecutar los siguientes comandos:
 `sudo apt-get update` para actualizar
 
 -15
+![15](https://user-images.githubusercontent.com/75091603/202873363-95cbc3d7-f0e7-4b81-92c4-8529e866dc5b.png)
 
 `sudo apt-get install nano` como editor de programas dentro de la vm
 `sudo apt-get install gcc` para ejecutar programas en c
 
 -16 
+![16](https://user-images.githubusercontent.com/75091603/202873366-4950ce56-1d8f-4fc7-99c7-13a17b2aa0b3.png)
 
 Después de las instalaciones subimos nuestro primer archivo dando click en "SUBIR ARCHIVO"
 
 -17 y 18
+![17](https://user-images.githubusercontent.com/75091603/202873370-35d673cf-da51-4885-98af-04bcec984c50.png)
+
+![18](https://user-images.githubusercontent.com/75091603/202873371-6447166b-c287-49e7-9cb2-0dc9a61ab335.png)
 
 Para compilar el archivo usamos `gcc -fopenmp 1_3.c` en este caso "1_3.c es el nombre de nuestro archivo y para ejecutarlo `/.a.out`
 
 -19
+![19](https://user-images.githubusercontent.com/75091603/202873373-009225c9-8e1b-4292-af87-6fedbc583b59.png)
 
 Para modificar el archivo usamos `nano 1_3.c` , ya realizados los cambios necesarios tecleamos `Ctrl + X` y luego `Y` para confirmar los cambios y después `Enter` para guardar 
 
 -20
+![20](https://user-images.githubusercontent.com/75091603/202873375-4b944dcd-f73e-4335-8e22-70d74fffe277.png)
 
 
 # Resultados
