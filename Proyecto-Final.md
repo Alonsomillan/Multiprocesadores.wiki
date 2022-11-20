@@ -96,3 +96,26 @@ Para modificar el archivo usamos `nano 1_3.c` , ya realizados los cambios necesa
 
 
 # Resultados
+
+| Características  | Virtual Machine  | PC               |
+|------------------|------------------|------------------|
+|Sistema Operativo |Linux: Ubuntu 18.04 LTS| Windows 10  | 
+| Procesador       |Intel(R) Xeon(R) CPU @ 2.20GHz| Intel(R) Core(TM) i7-7500U CPU @ 2.70GHz|
+| Núcleos          | 2                |  2               |
+| Memorias RAM     | 4.00 Gb          |  20.00 Gb        |
+| Almacenamiento   | 10 Gb            |  750 Gb          |
+
+## Actividad 1.3
+
+
+## Actividad 1.4
+
+
+## Actividad 1.5
+
+
+## Actividad 2.1
+
+
+## Actividad 2.2
+
