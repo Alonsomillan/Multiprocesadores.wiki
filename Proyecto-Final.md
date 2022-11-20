@@ -109,6 +109,33 @@ En esta sección, se hace una comparativa de los resultados de la ejecución de 
 
 ## Actividad 1.3
 
+En esta actividad se ejecutó el código en ambas máquinas con 3, 6, 9, 12, 15 y 18 threads, para cada uno de estos casos se ejecuto 15 veces el código para poder realizar una gráfica en la que se mostrara la comparación de la forma en que cada uno de los threads solicitados atiende al llamado.
+
+3 threads:
+
+-
+
+6 threads:
+
+-
+
+9 threads:
+
+-
+
+12 threads:
+
+-
+
+15 threads:
+
+-
+
+18 threads:
+
+-
+
+
 
 ## Actividad 1.4
 
