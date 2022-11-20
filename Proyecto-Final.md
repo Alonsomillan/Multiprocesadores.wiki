@@ -97,9 +97,11 @@ Para modificar el archivo usamos `nano 1_3.c` , ya realizados los cambios necesa
 
 # Resultados
 
+En esta sección, se hace una comparativa de los resultados de la ejecución de los códigos en mi computadora vs la VM. Como apoyo, se realizo una comparativa de de las especificaciones de cada máquina. 
+
 | Características  | Virtual Machine  | PC               |
 |------------------|------------------|------------------|
-|Sistema Operativo |Linux: Ubuntu 18.04 LTS| Windows 10  | 
+|Sistema Operativo |Linux: Ubuntu 18.04 LTS| Linux: Ubuntu 22.04 LTS| 
 | Procesador       |Intel(R) Xeon(R) CPU @ 2.20GHz| Intel(R) Core(TM) i7-7500U CPU @ 2.70GHz|
 | Núcleos          | 2                |  2               |
 | Memorias RAM     | 4.00 Gb          |  20.00 Gb        |
