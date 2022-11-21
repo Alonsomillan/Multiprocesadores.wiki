@@ -207,7 +207,9 @@ Establecemos un número común de threads y pasos.
 |Exponencial| 8.74| 2.03| 
 |Seno| 9.12 | 2.14|
 |Coseno| 9.73| 2.42|
-|Raíz cuadrada| 8.63|  2.23|
+|Raíz cuadrada| 8.63|  2.03|
+
+Como podemos observar los tiempos de ejecución son mejores en la PC, esto se debe a que mi computadora tiene mejores prestaciones que la virtual machine, a excepción de disco duro, pues el sistema operativo linux de mi computadora lo tengo instalado en un disco duro muy viejo y lento de mi computadora, en este aspecto la virtual machine tuvo mejor desempeño. En las operaciones matemáticas observamos en la tabla de resultados que el mejor tiempo se encontró en la raíz cuadrada.
 
 ## Actividad 2.1
 
