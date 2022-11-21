@@ -167,7 +167,7 @@ El número de pasos que se utilizo fue 1,000,000,000 , dándonos un primer tiemp
 
 -garfica 
 
-En total se realizaron 15 pruebas 
+En total se realizaron 15 pruebas en cada uno de los equipos y como podemos ver los resultados son similares puesto que en ambos el tiempo se estabiliza a partir de alrededor de los 40 y aunque a la virtual machine le toma 4 veces el tiempo que la PC podemos decir que para ambos casos el número de threads optimo a utilizar seria al rededor de los 45 puesto que utilizar menos tomaría más tiempo pero utilizar mas nos da el mismo tiempo pero desperdiciaremos recursos.
 
 
 ## Actividad 1.5
