@@ -143,27 +143,26 @@ Usando un programa que calcula el área bajo la curva, se determinara el número
 
 -
 
-El número de pasos que se utilizo fue -- , dándonos un primer tiempo de -- con un thread, de ahí fuimos aumentado hasta -- y se obtuvieron los resultados expuestos a continuación.
-
--tabla
+El número de pasos que se utilizo fue 1,000,000,000 , dándonos un primer tiempo de 16.22 en VM y 4.12 en PC con un thread, de ahí fuimos aumentado hasta 160 y se obtuvieron los resultados expuestos a continuación.
 
 | Threads | Tiempo(sec) VM | Tiempo(sec) PC |
 |---------|----------------|----------------|
-| 1 |    | 4.12 |
-| 5 |    | 10.93 |
-| 10 |    | 14.84 |
-| 20 |    | 4.88 |
-| 30 |    | 4.53 |
-| 40 |    | 2.74 |
-| 50 |    | 2.00 |
-| 60 |    | 2.11 |
-| 70 |    | 2.63 |
-| 80 |    | 2.32 |
-| 90 |    | 2.06 |
-| 100 |    | 2.65 |
-| 120|     | 2.35 |
-| 140|     | 2.03 |
-| 160|     | 2.38 |
+| 1 |  16.22  | 4.12 |
+| 5 | 12.46   | 10.93 |
+| 10 |  9.29  | 14.84 |
+| 20 |  8.73  | 4.88 |
+| 30 |  8.85  | 4.53 |
+| 40 |  8.97  | 2.74 |
+| 50 |  8.27  | 2.00 |
+| 60 |  8.57  | 2.11 |
+| 70 | 8.26   | 2.63 |
+| 80 |  8.59  | 2.32 |
+| 90 |  8.45  | 2.06 |
+| 100|  8.34  | 2.65 |
+| 120|   8.40  | 2.35 |
+| 140|  8.37   | 2.03 |
+| 160|  8.28   | 2.38 |
+
 
 
 -garfica 
