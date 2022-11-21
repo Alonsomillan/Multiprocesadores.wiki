@@ -172,7 +172,42 @@ En total se realizaron 15 pruebas en cada uno de los equipos y como podemos ver 
 
 ## Actividad 1.5
 
+En esta actividad veremos la comparación de tiempos al hacer paralelismo con los threads en las diferentes memorias de los equipos, siendo estas: RAM, cache y Disco duro, viendo cual es el tiempo de ejecución en cada una de ellas, así como también el tiempo de ejecución de diferentes operaciones matemáticas.
 
+Establecemos un número común de threads y pasos.
+
+| | VM | PC |
+|-----|-----|----|
+|Threads| 6 | 6 |
+|# Pasos| 1000000| 1000000|
+
+1. La velocidad de lecto-escritura de la memoria caché es de:
+
+| | VM | PC |
+|------|------|------|
+|Tiempo(seg) Caché| 8.2562 | 0.0695|
+
+2. La velocidad de lecto-escritura de la memoria RAM es de:
+
+| | VM | PC |
+|------|------|------|
+|Tiempo(seg) RAM| 113.2314 | 66.4527 |
+
+3. La velocidad de lecto-escritura del Disco Duro es de:
+
+| | VM | PC |
+|------|------|------|
+|Tiempo(seg)| 1.2676 | 6.3293 |
+
+4. La operación matemática mas lenta ejecutándose en la memoria Caché.
+
+|Función matemática| VM | PC |
+|-------------|------|------|
+|Potencia| 9.23 | 2.56|
+|Exponencial| 8.74| 2.03| 
+|Seno| 9.12 | 2.14|
+|Coseno| 9.73| 2.42|
+|Raíz cuadrada| 8.63|  2.23|
 
 ## Actividad 2.1
 
