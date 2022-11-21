@@ -139,8 +139,40 @@ En esta actividad se ejecutó el código en ambas máquinas con 3, 6, 9, 12, 15 
 
 ## Actividad 1.4
 
+Usando un programa que calcula el área bajo la curva, se determinara el número de threads óptimo para el cálculo de la solución con el mayor número de puntos que permita la arquitectura del procesador. Para representar la respuesta se mostrara una tabla y una gráfica que permita visualizar como se llego al resultado y la selección del thread en cada prueba. Para hacer uso de los threads utilizamos la librería OpenMp con su función `#pragma omp parallel` para realizar la paralelización de los threads.  
+
+-
+
+El número de pasos que se utilizo fue -- , dándonos un primer tiempo de -- con un thread, de ahí fuimos aumentado hasta -- y se obtuvieron los resultados expuestos a continuación.
+
+-tabla
+
+| Threads | Tiempo(sec) VM | Tiempo(sec) PC |
+|---------|----------------|----------------|
+| 1 |    | 4.12 |
+| 5 |    | 10.93 |
+| 10 |    | 14.84 |
+| 20 |    | 4.88 |
+| 30 |    | 4.53 |
+| 40 |    | 2.74 |
+| 50 |    | 2.00 |
+| 60 |    | 2.11 |
+| 70 |    | 2.63 |
+| 80 |    | 2.32 |
+| 90 |    | 2.06 |
+| 100 |    | 2.65 |
+| 120|     | 2.35 |
+| 140|     | 2.03 |
+| 160|     | 2.38 |
+
+
+-garfica 
+
+En total se realizaron 15 pruebas 
+
 
 ## Actividad 1.5
+
 
 
 ## Actividad 2.1
