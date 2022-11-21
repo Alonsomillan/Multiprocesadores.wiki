@@ -113,27 +113,27 @@ En esta actividad se ejecutó el código en ambas máquinas con 3, 6, 9, 12, 15 
 
 3 threads:
 
--
+![3](https://user-images.githubusercontent.com/75091603/203122872-eb4e3200-b4fc-46c4-8e7b-8486cb84f741.png)
 
 6 threads:
 
--
+![6](https://user-images.githubusercontent.com/75091603/203122882-902fdc18-b774-4794-9e6d-15bbb0db29a6.png)
 
 9 threads:
 
--
+![9](https://user-images.githubusercontent.com/75091603/203122894-8da92630-73ef-47ce-a6f4-ea845df6736d.png)
 
 12 threads:
 
--
+![12](https://user-images.githubusercontent.com/75091603/203122912-272f1521-0d1e-4966-8458-4a6debe8c9f2.png)
 
 15 threads:
 
--
+![15](https://user-images.githubusercontent.com/75091603/203122920-acc06f96-070e-42d6-a8d8-cfb2af29b8a6.png)
 
 18 threads:
 
--
+![18](https://user-images.githubusercontent.com/75091603/203122934-b8954b4d-8251-4137-a252-a10e048d0790.png)
 
 
 
