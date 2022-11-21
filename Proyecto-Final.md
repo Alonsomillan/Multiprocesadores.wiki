@@ -141,7 +141,7 @@ En esta actividad se ejecutó el código en ambas máquinas con 3, 6, 9, 12, 15 
 
 Usando un programa que calcula el área bajo la curva, se determinara el número de threads óptimo para el cálculo de la solución con el mayor número de puntos que permita la arquitectura del procesador. Para representar la respuesta se mostrara una tabla y una gráfica que permita visualizar como se llego al resultado y la selección del thread en cada prueba. Para hacer uso de los threads utilizamos la librería OpenMp con su función `#pragma omp parallel` para realizar la paralelización de los threads.  
 
--
+![1](https://user-images.githubusercontent.com/75091603/203113673-e30724dd-80d0-447c-bf33-3bdf83d81bd8.png)
 
 El número de pasos que se utilizo fue 1,000,000,000 , dándonos un primer tiempo de 16.22 en VM y 4.12 en PC con un thread, de ahí fuimos aumentado hasta 160 y se obtuvieron los resultados expuestos a continuación.
 
@@ -164,8 +164,7 @@ El número de pasos que se utilizo fue 1,000,000,000 , dándonos un primer tiemp
 | 160|  8.28   | 2.38 |
 
 
-
--garfica 
+![2](https://user-images.githubusercontent.com/75091603/203113733-00cde1eb-406b-4c9b-8b9f-069b18600d80.png)
 
 En total se realizaron 15 pruebas en cada uno de los equipos y como podemos ver los resultados son similares puesto que en ambos el tiempo se estabiliza a partir de alrededor de los 40 y aunque a la virtual machine le toma 4 veces el tiempo que la PC podemos decir que para ambos casos el número de threads optimo a utilizar seria al rededor de los 45 puesto que utilizar menos tomaría más tiempo pero utilizar mas nos da el mismo tiempo pero desperdiciaremos recursos.
 
