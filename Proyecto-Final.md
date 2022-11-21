@@ -135,6 +135,7 @@ En esta actividad se ejecutó el código en ambas máquinas con 3, 6, 9, 12, 15 
 
 ![18](https://user-images.githubusercontent.com/75091603/203122934-b8954b4d-8251-4137-a252-a10e048d0790.png)
 
+Como podemos observar en ambos casos la mayoría de las ocasiones es uno de los primero 3 threads el ser el primer llamado, sin embargo en la PC si se llegan a ver otros threads de vez en cuando, en la virtual machine el thread 1 tuvo un gran protagonismo llevándose mas del 90% de los experimentos. No sabría decir a que se debe esto pues ambos corren Linux como para culpar al sistema operativo por dicha diferencia.
 
 
 ## Actividad 1.4
