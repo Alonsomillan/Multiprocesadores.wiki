@@ -230,8 +230,10 @@ Como resultado obtuvimos exactamente las mismas imágenes de salida en la virtua
 
 Como podemos observar en en la tabla anterior, se obtuvieron mejores tiempos en la PC, esto debido a su mayor capacidad de prestaciones en sus especificaciones, también podemos observar que el tiempo aumento considerablemente en la imagen de mayor tamaño.
 
-
-
-
 ## Actividad 2.2
+
+Para esta ultima actividad se tomo la imagen original de la actividad anterior y esta vez se le aplico un blurring mediante paralelismo de threads con la librería OpenMP, se realizara una tabla en la que se toman los tiempos para poder hacer una comparación de la PC vs la virtual machine.
+
+| Tamaño de matriz | Tamaño de imagen| VM | PC |
+|--------|----------|------|------|
 
