@@ -241,3 +241,7 @@ Para esta ultima actividad se tomo la imagen original de la actividad anterior y
 
 De igual manera el tiempo de ejecución para la imagen de mayor tamaño fue mayor en ambos dispositivos y al igual que en la actividad anterior el tiempo de ejecución fue ligeramente menor en la PC.
 
+En la siguiente imagen podemos ver como se crearon todos los archivos de imágenes por cada matriz de blurreo.
+
+![1](https://user-images.githubusercontent.com/75091603/203227189-eee58f8e-3d75-4bac-b6ba-91a8a14f19e1.png)
+
