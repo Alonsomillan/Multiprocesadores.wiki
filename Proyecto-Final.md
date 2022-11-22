@@ -219,10 +219,18 @@ Como resultado obtuvimos exactamente las mismas imágenes de salida en la virtua
 
 | Acción | Tamaño | VM | PC |
 |--------|----------|------|------|
-| Blanco y negro |700*700 |.1031| .0152|
+|Blanco y negro |700*700 |.1031| .0152|
 |B y N invertida horizontal| 700*700| .6541| .0364|
 |B y N invertida vertical|700*700|.6325|.0356|
 |B y N invertida vertical y horizontal|700*700|.6845|.03752|
+|Blanco y negro |3840*2160|.2847| .03342|
+|B y N invertida horizontal| 3840*2160| .8316| .1596|
+|B y N invertida vertical|3840*2160|.8476|.1482|
+|B y N invertida vertical y horizontal|3840*2160|.9613|.1834|
+
+Como podemos observar en en la tabla anterior, se obtuvieron mejores tiempos en la PC, esto debido a su mayor capacidad de prestaciones en sus especificaciones, también podemos observar que el tiempo aumento considerablemente en la imagen de mayor tamaño.
+
+
 
 
 ## Actividad 2.2
