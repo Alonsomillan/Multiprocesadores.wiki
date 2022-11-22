@@ -215,6 +215,15 @@ Como podemos observar los tiempos de ejecución son mejores en la PC, esto se de
 
 En la siguiente actividad se procesaran dos imágenes en formato .bmp para cambiarlas a escala de grises y después rotarlas en diferentes orientaciones utilizado la libreria OpenMP y sus funciones `#pragma omp parallel` y `#pragma omp sections` para la paralelizacion de las tareas a ejecutar.
 
+Como resultado obtuvimos exactamente las mismas imágenes de salida en la virtual machine y en la PC, para agregar un parámetro de comparación se incluyo el tiempo de ejecución que tomo para rotar cada imagen.
+
+| Acción | Tamaño | VM | PC |
+|--------|----------|------|------|
+| Blanco y negro |700*700 |.1031| .0152|
+|B y N invertida horizontal| 700*700| .6541| .0364|
+|B y N invertida vertical|700*700|.6325|.0356|
+|B y N invertida vertical y horizontal|700*700|.6845|.03752|
+
 
 ## Actividad 2.2
 
