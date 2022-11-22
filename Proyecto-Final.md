@@ -245,3 +245,8 @@ En la siguiente imagen podemos ver como se crearon todos los archivos de imágen
 
 ![1](https://user-images.githubusercontent.com/75091603/203227189-eee58f8e-3d75-4bac-b6ba-91a8a14f19e1.png)
 
+# Conclusión
+
+Para concluir podemos decir que el procesamiento en la nube es de gran ayuda pues este ayuda a las pequeñas y grandes empresas a ahorrar mucho dinero y tiempo en equipos físicos pues con la nube solo contratas el equipo y las prestaciones que necesitas en el momento y si necesitas mas contratar mas o menos en caso de lo contrario, así como también no tener que preocuparse por el espacio y mantenimiento que este tipo de equipos necesitan. Y que gracias al crecimiento que han tenido, actualmente somos capaces de realizar programas que se ejecuten en paralelo desde la nube, sacando así un aun mayor provecho de estos recursos. 
+
+
