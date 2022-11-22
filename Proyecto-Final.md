@@ -213,6 +213,8 @@ Como podemos observar los tiempos de ejecución son mejores en la PC, esto se de
 
 ## Actividad 2.1
 
+En la siguiente actividad se procesaran dos imágenes en formato .bmp para cambiarlas a escala de grises y después rotarlas en diferentes orientaciones utilizado la libreria OpenMP y sus funciones `#pragma omp parallel` y `#pragma omp sections` para la paralelizacion de las tareas a ejecutar.
+
 
 ## Actividad 2.2
 
