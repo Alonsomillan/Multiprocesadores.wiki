@@ -234,6 +234,10 @@ Como podemos observar en en la tabla anterior, se obtuvieron mejores tiempos en 
 
 Para esta ultima actividad se tomo la imagen original de la actividad anterior y esta vez se le aplico un blurring mediante paralelismo de threads con la librería OpenMP, se realizara una tabla en la que se toman los tiempos para poder hacer una comparación de la PC vs la virtual machine.
 
-| Tamaño de matriz | Tamaño de imagen| VM | PC |
+| Tamaño de matrices| Tamaño de imagen| VM | PC |
 |--------|----------|------|------|
+| 1 - 39 | 700*700  | 53.2237| 36.1863|
+| 1 - 39 | 3840*2160| 170.6155| 123.3411| 
+
+De igual manera el tiempo de ejecución para la imagen de mayor tamaño fue mayor en ambos dispositivos y al igual que en la actividad anterior el tiempo de ejecución fue ligeramente menor en la PC.
 
